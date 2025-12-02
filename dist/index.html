@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Landing — Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased bg-gray-50 text-gray-800">
+
+  <!-- NAV -->
+  <header class="bg-white shadow-sm sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="#" class="text-xl font-bold">Brand<span class="text-indigo-600">.</span></a>
+
+      <nav id="nav" class="hidden md:flex gap-6 items-center">
+        <a class="hover:text-indigo-600" href="#features">Features</a>
+        <a class="hover:text-indigo-600" href="#pricing">Pricing</a>
+        <a class="hover:text-indigo-600" href="#contact">Contact</a>
+        <a class="ml-4 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700" href="#cta">Get Started</a>
+      </nav>
+
+      <!-- mobile menu button -->
+      <button id="menuBtn" aria-label="Menu"
+        class="md:hidden p-2 rounded-md hover:bg-gray-100">
+        <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- mobile nav -->
+    <div id="mobileNav" class="md:hidden hidden bg-white border-t">
+      <div class="px-6 py-4 flex flex-col gap-2">
+        <a href="#features" class="py-2">Features</a>
+        <a href="#pricing" class="py-2">Pricing</a>
+        <a href="#contact" class="py-2">Contact</a>
+        <a class="py-2 px-4 bg-indigo-600 text-white rounded-md inline-block w-max" href="#cta">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="max-w-6xl mx-auto px-6 lg:px-8">
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center pt-14">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+          Build beautiful interfaces<br/>
+          <span class="text-indigo-600">fast with TailwindCSS</span>
+        </h1>
+        <p class="mt-6 text-lg text-gray-600">A fully responsive modern landing page template with clean UI and smooth animations — perfect for product or portfolio.</p>
+
+        <div class="mt-8 flex gap-4">
+          <a id="cta" class="px-6 py-3 bg-indigo-600 text-white rounded-md shadow hover:bg-indigo-700" href="#contact">Start free</a>
+          <a class="px-6 py-3 border rounded-md" href="#features">See features</a>
+        </div>
+
+        <div class="mt-8 flex gap-6 text-sm text-gray-500">
+          <div>✅ Fast load</div>
+          <div>✅ Mobile-first</div>
+          <div>✅ Easy to customize</div>
+        </div>
+      </div>
+
+      <div class="flex justify-center items-center">
+        <div class="w-full max-w-md p-6 bg-white rounded-2xl shadow-lg transform transition-all duration-500 hover:-translate-y-2">
+          <img src="https://via.placeholder.com/600x380" alt="product" class="rounded-lg w-full h-auto" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg">Fast Performance</h3>
+        <p class="mt-2 text-sm text-gray-600">Optimised for speed with minimal overhead.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg">Responsive</h3>
+        <p class="mt-2 text-sm text-gray-600">Looks great on all devices and screen sizes.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg">Easy to Customize</h3>
+        <p class="mt-2 text-sm text-gray-600">Simple structure to change colors, layout, and content.</p>
+      </div>
+    </section>
+
+    <!-- CTA/Banner -->
+    <section class="mt-16 bg-indigo-600 text-white rounded-xl p-8 text-center">
+      <h2 class="text-2xl font-bold">Ready to ship your product?</h2>
+      <p class="mt-2">Start with this template and customize in minutes.</p>
+      <div class="mt-4">
+        <a href="#" class="inline-block px-6 py-3 bg-white text-indigo-600 rounded-md font-semibold">Get Started</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="mt-16 py-12">
+      <div class="max-w-2xl mx-auto bg-white rounded-lg p-8 shadow">
+        <h3 class="text-xl font-semibold">Contact us</h3>
+        <form class="mt-4 grid grid-cols-1 gap-4">
+          <input class="p-3 border rounded-md w-full" type="text" placeholder="Your name" />
+          <input class="p-3 border rounded-md w-full" type="email" placeholder="Email" />
+          <textarea class="p-3 border rounded-md w-full" rows="4" placeholder="Message"></textarea>
+          <div class="flex justify-end">
+            <button type="submit" class="px-5 py-3 bg-indigo-600 text-white rounded-md">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="mt-12 mb-8 text-center text-sm text-gray-500">
+      © <span id="year"></span> Brand. All rights reserved.
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
